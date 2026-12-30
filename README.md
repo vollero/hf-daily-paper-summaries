@@ -8,6 +8,7 @@ Reports may be incomplete or contain model errors. Verify important claims again
 
 ## Summaries
 
+- [2026-12-29](summaries/2026/12/2026-12-29.md) · [relationship graph](summaries/2026/12/2026-12-29/relationships.md)
 - [2026-12-28](summaries/2026/12/2026-12-28.md) · [relationship graph](summaries/2026/12/2026-12-28/relationships.md)
 - [2026-12-25](summaries/2026/12/2026-12-25.md) · [relationship graph](summaries/2026/12/2026-12-25/relationships.md)
 - [2026-12-24](summaries/2026/12/2026-12-24.md) · [relationship graph](summaries/2026/12/2026-12-24/relationships.md)
